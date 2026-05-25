@@ -14,13 +14,13 @@
 
 ## Ouroboros에서 무엇을 차용했는가
 
-3개 핵심 개념만 가져왔습니다.
+핵심 개념 3개만 가져왔다.
 
 1. **Ambiguity Gate** — 명확도가 일정 수준(0.8) 이상이어야 다음 단계로 진행. `spec` 의 수렴 판정, `spec-gap tier=deep` 의 0.8 게이트에 적용.
 2. **Multi-Persona Interview** — 한 LLM에 여러 시각을 강제로 분기시켜 빈틈을 노출. Ouroboros의 9 페르소나를 5개(spec) / 2개(mid) / 5개(deep)로 *티어별*로 줄임.
 3. **Code-Enforced Order** — 프롬프트가 아니라 명령 코드가 단계 순서를 잠금. *프롬프트 룰은 LLM이 무시할 수 있다는* Ouroboros 인사이트를 슬래시 명령·Skill 분기에 적용.
 
-차용하지 않은 것: contract_id, ralph 루프, 온톨로지 유사도, 9 페르소나 풀세트, 다중 모델 합의. **개인 워크플로엔 무게추라서 의도적으로 뺐습니다.**
+차용하지 않은 것: contract_id, ralph 루프, 온톨로지 유사도, 9 페르소나 풀세트, 다중 모델 합의. **개인 워크플로엔 무게추라서 일부러 뺐다.**
 
 ## Ouroboros와의 차이
 
